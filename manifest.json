@@ -1,8 +1,8 @@
 {
     "name": "LieButton",
-    "version_number": "1.0.0",
+    "version_number": "1.0.4",
     "website_url": "https://github.com/AntSkarr/Silksong-Lie-Button-Mod",
-    "description": "A simple mod for Silksong. Click a button (deafult is the keyboard L) to lie down.",
+    "description": "A simple cosmetic mod for Silksong. Click a customizable button to lay yourself down.",
     "dependencies": [
         "BepInEx-BepInExPack_Silksong-5.4.2304"
     ]
